@@ -1,0 +1,28 @@
+[package]
+name = "outbreak-sim"
+version = "1.0.0"
+edition = "2024"
+description = "Simulates vaccine trials that vaccinate whole communities, and shows what they can see that others can't"
+license = "MIT"
+repository = "https://github.com/LEONARD-CCNA/outbreak-sim"
+
+[[bin]]
+name = "outbreak"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+many_single_char_names = "allow"
+missing_panics_doc = "allow"
+missing_errors_doc = "allow"
+must_use_candidate = "allow"
+unnecessary_wraps = "allow"
+
+[profile.test]
+opt-level = 2
